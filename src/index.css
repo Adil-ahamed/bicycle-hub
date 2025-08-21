@@ -1,0 +1,186 @@
+/* :root {
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+} */
+@import url("https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Sora", sans-serif !important;
+}
+
+body {
+  background-color: black;
+  color: white;
+}
+
+.navbar {
+  padding: 1rem 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  /* background-color: black; */
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  height: 50px;
+}
+
+.site-name {
+  font-weight: 700;
+  font-size: 16px;
+  color: white;
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+  align-items: center;
+  list-style: none;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #aaa;
+  font-size: 14px;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: white;
+}
+
+.nav-links a.active {
+  color: white;
+  font-weight: 600;
+}
+
+.btn-contact {
+  /* background-color: #b6d434;
+  color: black;
+  padding: 7px 15px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;*/
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.3s;
+  padding: 0.5rem 1rem;
+  background: #b6d434;
+  border: 2px solid #1c1c1c;
+  box-shadow: 5px 5px 0px #282828;
+  border-radius: 34px;
+}
+
+.btn-contact:hover {
+  color: black;
+  transform: scale(1.05);
+}
+.social-links {
+  background: #b6d434 !important;
+  width: 40 !important;
+  height: 40 !important;
+  box-shadow: 5px 5px 0px #282828 !important;
+}
+.social-links:hover {
+  background: #96ad2f !important;
+}
+
+/* Ride into a New Adventure */
+
+/* Backgrounds */
+.dark-bg {
+  background: #1c1c1c;
+  padding: 1rem, 1.3rem;
+}
+.gray-bg {
+  background: #cdcdcd;
+}
+.lime-bg {
+  background: #b6d434;
+}
+.gray-dark-bg {
+  background: #808080;
+}
+
+/* Texts */
+.light-gray-txt {
+  color: #1c1c1c;
+}
+.gray-txt {
+  color: #808080;
+}
+.lime-txt {
+  color: #b6d434;
+}
+.black-txt {
+  color: #000000;
+}
+
+.text-inverted {
+  color: white; /* original color */
+  filter: invert(1);
+}
+.manrope-txt-family {
+  font-family: "Manrope", sans-serif !important;
+}
+
+/* swiper section */
+
+.swiper-container {
+  overflow: hidden; /* Hides items that go outside the container */
+  width: 100%;
+  background-color: #1a1a1a; /* Example background from the image */
+  padding: 20px 0;
+}
+
+.swiper-wrapper {
+  display: flex;
+  width: fit-content;
+  animation: scroll-left 20s linear infinite; /* The keyframe animation */
+}
+
+/* Optional: pause the animation when the user hovers over the swiper */
+.swiper-wrapper:hover {
+  animation-play-state: paused;
+}
+
+.swiper-item {
+  display: flex; /* Make the content a flex container */
+  align-items: center; /* Vertically center the items */
+  gap: 15px; /* Add some space between the image and the text */
+  padding: 0 40px;
+  white-space: nowrap;
+  color: white;
+  font-weight: bold;
+  font-size: 5rem;
+}
+
+@keyframes scroll-left {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
